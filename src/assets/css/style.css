@@ -1,0 +1,15 @@
+@import url('./home/hero.css');
+@import url('./home/choice.css');
+@import url('./home/feedback.css');
+@import url('./home/frequently.css');
+@import url('./header/header.css');
+
+.container{
+    max-width: 1512px;
+    width: 100%;
+}
+.wrap-all{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}

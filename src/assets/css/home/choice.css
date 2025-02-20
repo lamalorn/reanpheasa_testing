@@ -1,0 +1,35 @@
+.choice{
+    width: 100%;
+    padding: 0 100px;
+    display: flex;
+    justify-content: center;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    gap: 10px;
+    width: 50%;
+}
+
+.cardGrid{
+    /* display: grid; */
+    /* grid-template-columns: repeat(4,1fr); */
+    padding: 50px 0;
+    margin-bottom: 100px;
+    width: 100%;
+    display: flex; 
+    justify-content: space-between;
+
+}
+.wrap-card{
+    width: 283px; 
+    height: 279.67px; 
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 1px 1px 3px 1px gray;
+}
+.wrap_description{
+    display: flex;
+    flex-direction: column;
+}

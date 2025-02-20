@@ -1,0 +1,64 @@
+.footer{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.logo-footer{
+    display: flex;
+    justify-content:space-between;
+    padding: 48px 0;
+}
+.search button{
+    width: 110px;
+    height: 45.5px;
+    color: white;
+    background-color: blue;
+}
+.input-footer{
+    height: 46px;
+    width: 345px;
+    padding: 10px;
+    border: 1px solid rgb(169, 169, 169);
+}
+.input-footer:focus{
+    outline: none;
+}
+.wrap-table-footer{
+    width: 100%;
+    padding:48px 0;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+.table-footer{
+    width: 100%;
+    
+}
+.table-footer tr th{
+    padding: 12px 0;
+}
+
+tbody tr td{
+    padding: 5px 0;
+}
+.icon-contact-footer{
+    display: flex;
+    gap: 30px;
+}
+.link-icon-footer{
+    color: inherit;
+}
+.footer-buttom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px 0;
+}
+.menu-footer{
+    display: flex;
+    gap: 50px;
+}
+.link-footer{
+    font-size: 16px;
+    text-decoration: none;
+    color: black;
+}
