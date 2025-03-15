@@ -6,14 +6,14 @@ const HeroSection = () => {
   return (
     <>
       <div className="header">
-        <header className="wrap-container container">
+        <header className="wrap-container ">
           <div className="hero-section">
             <div className="first-text">
               <img src={check} alt="check" />
               <p style={{ margin: "0px" }}>AI-powered platform</p>
             </div>
-            <h1>REAN PHEASA</h1>
-            <h3>ENGLISH IS FOR EVERYONE</h3>
+            <p className="h11">REAN PHEASA</p>
+            <p className="h33">ENGLISH IS FOR EVERYONE</p>
             <p className="sub_tittle">
               An AI-powered platform dedicated to helping Cambodian students
               improve their English proficiency

@@ -8,7 +8,7 @@ const Layout = () => {
     <>
       <HeaderBar />
       <Outlet />
-      <Footer />
+      {/* <Footer /> */}
     </>
   );
 };

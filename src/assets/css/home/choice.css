@@ -1,8 +1,9 @@
+
 .choice{
     width: 100%;
     padding: 0 100px;
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
 }
 section{
     display: flex;
@@ -11,19 +12,31 @@ section{
     gap: 10px;
     width: 50%;
 }
-
+.sec-p1{
+    font-size: 20px;
+    font-weight: bold;
+    color: orange;
+    margin: 0 0 -15px 4px;
+}
+.sec-p2{
+    font-size: 48px; 
+    font-weight: bold;
+}
+.sec-p{
+    font-size: 16; font-weight: "400";
+}
 .cardGrid{
-    /* display: grid; */
-    /* grid-template-columns: repeat(4,1fr); */
     padding: 50px 0;
     margin-bottom: 100px;
+    gap: 30px;
     width: 100%;
     display: flex; 
+    flex-wrap: wrap;
     justify-content: space-between;
 
 }
 .wrap-card{
-    width: 283px; 
+    width: 23%; 
     height: 279.67px; 
     border-radius: 10px;
     overflow: hidden;
@@ -32,4 +45,66 @@ section{
 .wrap_description{
     display: flex;
     flex-direction: column;
+}
+.p-card-description{
+    font-size: 12px; 
+    font-weight: 400; 
+    margin: 0 ;
+    padding: 0 10px;
+}
+@media screen and (max-width:1325px) {
+    .wrap-card{
+        width: calc(50% - 16px);
+    }
+}
+@media (max-width:1000px) {
+    .choice{
+        padding: 0 50px;
+    }
+    .container{
+        --bs-gutter-x: 0 !important;
+    }
+}
+@media (max-width:578px) {
+    .choice{
+        padding: 0 25px;
+    }
+    section{
+        width: 100%;
+    }
+    .sec-p2{
+        font-size: 40px;
+    }
+    .sec-p{
+        margin: 0;
+        font-size: 16px;
+    }
+}
+@media (max-width:530px) {
+    .cardGrid{
+        flex-direction: column;
+        align-items: center;
+        padding-top: 20px;
+        margin: 0;
+    }
+    .wrap-card{
+        width: 100%;
+    }
+}
+@media (max-width:500px) {
+    .sec-p1{
+        font-size: 15px;
+        margin: 0;
+    }
+    .sec-p2{
+        font-size: 20px;
+        margin: 0;
+    }
+    .sec-p{
+        margin: 0;
+        font-size: 10px;
+    }
+    .p-card-description{
+        font-size: 9px;
+    }
 }

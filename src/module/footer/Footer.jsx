@@ -10,7 +10,7 @@ import { FaLinkedinIn } from "react-icons/fa";
 const Footer = () => {
   return (
     <>
-      <section className="footer container">
+      <section className="footer containers">
         <div className="logo-footer">
           <h1>LOGO</h1>
           <div className="search">

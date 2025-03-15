@@ -3,17 +3,14 @@ import iconMinus from "../../../assets/image/IconMinus.svg";
 const FrequentlyAskQuestion = () => {
   return (
     <>
-      <div
-        className="wrap-all"
-        data-aos="fade-up"
-        style={{ padding: "0 100px" }}
-      >
-        <div className="container wrap-faq wi">
+      <div className="wrap-all" data-aos="fade-up">
+        <div className="containera  wrap-faq wi">
           <h1
             style={{
               fontSize: "40px",
               fontWeight: "bold",
               color: "dodgerblue",
+              textAlign: "center",
             }}
           >
             Frequently Ask Questions

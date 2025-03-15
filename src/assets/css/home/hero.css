@@ -7,26 +7,31 @@
 p {
     font-size: 16px;
     font-weight: 500;
+    font-family: "Kantumruy Pro", serif;
+
 }
 
-h1 {
+.h11 {
+    font-family: "Kantumruy Pro", serif;
     font-size: 80px;
     font-weight: bold;
+    text-align: start;
 }
 
-h3 {
+.h33 {
+    font-family: "Kantumruy Pro", serif;
     font-size: 32px;
     font-weight: 600;
+    text-align: start;
 }
 
 .header {
-    width: 100%;
+    /* width: 100%; */
     position: relative;
     height: 871px;
     overflow: hidden;
     padding: 0;
     background-color: #DEF3FF;
-    padding: 0 100px;
 }
 
 .header::before {
@@ -36,6 +41,7 @@ h3 {
     left: 0;
     width: 100%;
     height: 300px;
+    filter: brightness(0) invert(1);
     background: url('../../image/wave.svg');
     background-size: cover;
     background-repeat: no-repeat;
@@ -53,7 +59,6 @@ h3 {
 
 .wrap-container {
     position: absolute;
-    /* max-width: 1512px; */
     width: 100%;
     top: 55%;
     left: 50%;
@@ -61,11 +66,11 @@ h3 {
     display: flex;
     justify-content: space-between;
     padding: 0 100px;   
-    width: 100%;
     z-index: 3;
 }
 
 .hero-section {
+    width: 50%;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -113,4 +118,190 @@ h3 {
     object-fit: cover;
     position: absolute;
     bottom: 1px;
+}
+@media  (max-width:1400px) {
+    .person{
+        width: 482px;
+        height: 482px;
+    }
+    .person-img{
+        height: 680px;
+        bottom: 0px;
+    }
+}
+@media  (max-width:1200px) {
+    .person-img{    
+        height: 650px;
+        bottom: 0px;
+    }
+}
+@media (max-width:1000px) {
+    .header{
+        height: 650px;
+    }
+   .wrap-container{
+    top: 20%;
+    left: 0;
+    padding: 0 50px;
+    transform: unset;
+   }
+   .header::before{
+    height: 200px;
+}
+.h11{
+    font-size: 30px;
+}
+.h33{
+    font-size: 25px;
+}
+}
+@media  (max-width:992px) {
+    .h33{
+        font-size: 20px;
+    }
+    .person{
+        height: 454.19px;
+    }
+    .person-img{
+        height: 600px;
+        bottom: 0;
+    }
+}
+@media (max-width:800px) {
+    .h11{
+        font-size: 30px;
+    }
+    .h33{
+        font-size: 17px;
+    }
+    .person{
+        height: 405.53px;
+    }
+    .person-img{
+        height: 570px;
+    }
+    
+}@media (max-width:700px){
+    .header{
+        height: 500px;
+    }
+    .header::before{
+        height: 140px;
+    }
+    .h11{
+        font-size: 20px;
+    }
+    .h33{
+        font-size: 15px;
+    }
+    p{
+        font-size: 13px;
+    }
+    .sub_tittle{
+        font-size: 13px;
+        padding: 0;
+    }
+    .person{
+        width: 300px;
+        height: 300px;
+    }
+    .person-img{
+        height: 400px;
+    }
+    .btn-hero{
+        width: 120px;
+        font-size: 10px;
+    }
+}
+@media (max-width:578px){
+    .wrap-container{
+        padding: 0 25px;
+
+    }
+    .h33{
+        font-size: 13px;
+    }
+    .sub_tittle{
+        font-size: 10px;
+    }
+    .person{
+        width: 250px;
+        height: 250px;
+    }
+    .person-img{
+        height: 340px;
+    }
+    .btn-hero{
+        height: 40px;
+        width: 100px;
+        font-size: 7px;
+    }
+    .btn-hero img{
+        height: 20px;
+    }
+}
+@media (max-width:501px){
+    .header{
+        height: 400px;
+    }
+    .header::before{
+        height: 100px;
+    }
+    .person{
+        width: 218px;
+        height: 218px;
+    }
+    .person-img{
+        height: 300px;
+    }
+    .h33{
+        font-size: 10px;
+    }
+    .sub_tittle{
+        font-size: 9px;
+    }
+}
+@media (max-width:439px) {
+    .header{
+        height: 300px;
+    }
+    .first-text p{
+        font-size: 8px;
+    }
+    .h11{
+        margin: 0;
+        font-size: 15px;
+    }
+    .h33{
+        margin-bottom:5px;
+    }
+    .sub_tittle{
+        margin: 0;
+        font-size: 7px;
+    }
+    .person{
+        height: 190px;
+        width: 190px;
+    }
+    .person-img{
+        height: 260px;
+    }
+    
+}
+@media (max-width:401px) {
+    .h33{
+        font-size: 7px;
+    }
+}
+@media (max-width:376px) {
+    .header::before{
+        height: 80px;
+    }
+    .person{
+        height: 160px;
+    }
+    .person-img{
+        height: 220px;
+    }
+
 }
