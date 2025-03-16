@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap');
+.header-top{
+    width: 100%;
+    height: 111px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+}
+.header-menu{
+    display: none;
+}
+.wrap-header-ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: "Kantumruy Pro", serif;
+    height: 100%;
+}
+.link{
+    display: flex;
+    align-items: center;
+    height: 80px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+    height: 100%;
+}
+
+.link:hover {
+    cursor: pointer;
+    border-bottom:1px solid black;
+}
+.wrap-btn{
+    display: flex;
+    align-items: center ;
+    justify-content: flex-end ;
+    gap: 20px;
+}
+.wrap-btn button{
+    font-family: "Kantumruy Pro", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    border-radius: 25px;
+    height: 50px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+}
+.btn01{
+    background-color: rgb(0, 0, 135);
+}
+.btn02{
+    background-color: rgb(255, 128, 0);
+}
+@media (max-width:1200px) {
+    .header-top{
+        height: 90px;
+    }
+    .header-top div img{
+        height: 100%;
+    }
+}
+@media (max-width:1150px) {
+    .wrap-header-ul{
+        justify-content: flex-end;
+        gap: 15px;
+    }
+    .wrap-btn button{
+        padding: 15px;
+    }
+}
+@media (max-width:1000px) {
+    .header-top{
+        padding: 0 50px;
+    }
+    .header-menu{
+        font-size: 30px;
+        display: block;
+    }
+    .wrap-header-ul{
+        display:none;
+    }
+    .wrap-btn{
+        display: none;
+    }
+}
+@media (max-width:701px){
+    .header-top{
+        height: 70px;
+    }
+}
+@media (max-width:578px) {
+    
+    .header-top{
+        padding: 0 25px;
+        height: 50px;
+    }
+}
+@media (max-width:439px) {
+    .header-menu{
+        font-size: 20px;
+    }
+    .header-top{
+        height: 50px;
+    }
+}
