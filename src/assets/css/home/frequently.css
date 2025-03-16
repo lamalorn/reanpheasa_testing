@@ -1,0 +1,98 @@
+.wrap-all{
+    padding: 0 100px;
+}
+.wrap-faq{
+    width: 100%;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.grid{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-items: start;
+    gap: 40px;
+}
+.grid1{
+    display: flex;
+    flex-direction: column;
+    gap:40px;
+}
+.first_element{
+    width: 100%;
+    height: 240px;
+    /* width: 637.16px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 32px;
+    box-shadow: 0px 0 30px 00px rgb(197, 197, 197);
+}
+.icon{
+    margin: 0 32px 0 0;
+    width: 25.12px;
+    height: 3px;
+}
+.text{
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+.text1{
+    font-size: 18px;
+    font-weight: bold;
+}
+.text2{
+    font-size: 14px;
+    font-weight: 400;
+}
+.grid2{
+    display: grid;
+    grid-template-rows: repeat(3,1fr);
+    gap:40px
+}
+.cards{
+    box-sizing: border-box;
+    width: 100%;
+    /* width: 637.16px; */
+    height: 100px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0px 0 30px 00px rgb(197, 197, 197);
+}
+.cards img{
+    /* margin: 0 32px 0 0; */
+    margin: 0 32px;
+    width: 20px;
+    height: 18px;
+}
+.cards p {
+    font-size: 18px;
+    margin: 0;
+}
+
+@media screen and (max-width:1190px) {
+    .cards p{
+        margin: 0;
+        font-size: 15px;
+    }
+}
+@media (max-width:1000px) {
+    .wrap-all{
+        padding: 0 50px;
+    }
+}
+@media (max-width:992px){
+    .wrap-faq{
+        height: 100%;
+    }
+    .wrap-faq h1{
+        padding: 0 0 40px 0;
+    }
+    .grid{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
