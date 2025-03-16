@@ -1,3 +1,10 @@
+import "./App.css";
+import HeaderBar from "./module/header/HeaderBar";
+
 export default function App() {
-  return <div className="bg-blue-400">Navbar</div>;
+  return (
+    <>
+      <HeaderBar />
+    </>
+  );
 }
